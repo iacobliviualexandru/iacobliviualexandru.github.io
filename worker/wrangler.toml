@@ -1,0 +1,11 @@
+name = "cv-analiza"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ALLOWED_ORIGINS = "https://iacobliviualexandru.github.io,http://localhost:8080"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT"
+id = "SE_COMPLETEAZA_LA_SARCINA_10"

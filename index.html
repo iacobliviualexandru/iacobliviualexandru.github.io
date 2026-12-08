@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iacob Liviu Alexandru, Android & Multiplatform Developer</title>
+<meta name="description" content="Android and Kotlin Multiplatform developer. Upload a job description and see how well my profile fits.">
+<meta property="og:title" content="Iacob Liviu Alexandru, Android & Multiplatform Developer">
+<meta property="og:description" content="Upload a job description and see how well my profile fits.">
+<meta property="og:image" content="https://iacobliviualexandru.github.io/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="ai-endpoint" content="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header class="sus">
+  <a class="marca" href="#">Liviu Iacob</a>
+  <nav aria-label="Main">
+    <a href="#analiza" data-i18n="nav.analysis">Check fit</a>
+    <a href="#experienta" data-i18n="nav.experience">Experience</a>
+    <a href="#proiecte" data-i18n="nav.projects">Projects</a>
+    <a href="#echipa" data-i18n="nav.team">AI colleagues</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <button id="lang" type="button" data-i18n="lang.switch">Română</button>
+</header>
+
+<main>
+  <section class="hero">
+    <img src="img/hero.webp" alt="" width="1817" height="866" fetchpriority="high">
+    <div class="hero-text">
+      <h1>Iacob Liviu Alexandru</h1>
+      <p class="rol">Android &amp; Multiplatform Developer</p>
+      <p data-i18n="hero.lead"></p>
+      <div class="actiuni">
+        <a class="buton principal" href="#analiza" data-i18n="hero.cta"></a>
+        <a class="buton" href="cv/CV_Iacob_Liviu_Alexandru.pdf" data-i18n="hero.cv"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="analiza" class="analiza">
+    <div class="panou">
+      <h2 data-i18n="an.title"></h2>
+      <p data-i18n="an.lead"></p>
+      <form id="form-analiza" novalidate>
+        <label for="fisier" data-i18n="an.file"></label>
+        <input id="fisier" type="file" accept=".pdf,.docx,.txt,.md">
+        <label for="text-anunt" data-i18n="an.paste"></label>
+        <textarea id="text-anunt" rows="5" data-i18n-placeholder="an.placeholder"></textarea>
+        <p id="eroare-analiza" class="eroare" role="alert"></p>
+        <button class="buton principal" type="submit" data-i18n="an.submit"></button>
+      </form>
+      <div id="raport" class="raport" aria-live="polite"></div>
+      <div id="zona-ai" class="zona-ai" hidden>
+        <h3 data-i18n="ai.title"></h3>
+        <p data-i18n="ai.lead"></p>
+        <button id="btn-ai" class="buton" type="button" data-i18n="ai.button"></button>
+        <p id="ai-stare" class="stare" aria-live="polite"></p>
+        <div id="raport-ai" class="raport"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experienta" class="sectiune">
+    <h2 data-i18n="exp.title"></h2>
+    <ol id="lista-experienta" class="cronologie"></ol>
+    <h3 data-i18n="edu.title"></h3>
+    <p id="educatie"></p>
+  </section>
+
+  <section id="proiecte" class="sectiune">
+    <h2 data-i18n="proj.title"></h2>
+    <div id="lista-proiecte"></div>
+  </section>
+
+  <section id="echipa" class="sectiune echipa">
+    <h2 data-i18n="team.title"></h2>
+    <p data-i18n="team.lead"></p>
+    <img src="img/echipa.webp" alt="" width="1400" height="788" loading="lazy">
+    <div class="pareri">
+      <blockquote><p data-i18n="team.claude_text"></p><footer data-i18n="team.claude_title"></footer></blockquote>
+      <blockquote><p data-i18n="team.codex_text"></p><footer data-i18n="team.codex_title"></footer></blockquote>
+    </div>
+  </section>
+
+  <section id="competente" class="sectiune">
+    <h2 data-i18n="skills.title"></h2>
+    <div id="lista-competente" class="competente"></div>
+  </section>
+
+  <section id="contact" class="sectiune contact">
+    <h2 data-i18n="contact.title"></h2>
+    <p data-i18n="contact.lead"></p>
+    <div class="actiuni">
+      <a class="buton principal" href="https://www.linkedin.com/in/iacob-liviu-alexandru-664aa4ba" rel="noopener" data-i18n="contact.linkedin"></a>
+      <button id="btn-email" class="buton" type="button" data-i18n="contact.email_show"></button>
+      <a id="email" class="email" hidden></a>
+    </div>
+  </section>
+</main>
+<footer class="jos"><p data-i18n="footer.note"></p></footer>
+</body>
+</html>

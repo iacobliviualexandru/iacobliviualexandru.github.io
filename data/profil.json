@@ -1,0 +1,111 @@
+{
+  "name": "Iacob Liviu Alexandru",
+  "title": { "en": "Android & Multiplatform Developer", "ro": "Developer Android și Multiplatform" },
+  "location": "Ploiești, Romania",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/iacob-liviu-alexandru-664aa4ba",
+    "github": "https://github.com/iacobliviualexandru",
+    "kiaAccess": "https://play.google.com/store/search?q=Kia%20Access&c=apps"
+  },
+  "summary": {
+    "en": "Android and C++ developer with experience in connected-car apps, drone software and personal mobile products. I combine hands-on Android work with Kotlin Multiplatform and a structured, AI-assisted way of building and testing software.",
+    "ro": "Developer Android și C++, cu experiență în aplicații pentru mașini conectate, software pentru drone și produse mobile proprii. Combin munca practică pe Android cu Kotlin Multiplatform și un mod structurat, asistat de AI, de a construi și testa software."
+  },
+  "experience": [
+    {
+      "period": { "en": "Jul 2017 – present", "ro": "iul. 2017 – prezent" },
+      "role": { "en": "Android Developer", "ro": "Developer Android" },
+      "company": "Team Extension SRL",
+      "points": {
+        "en": ["Built Android apps, including Kia Access for Kia vehicles.", "Integrated OkHttp networking, Dexter permissions, Firebase Analytics and Cloud Messaging.", "Added Google Play Services Wearable support for smartwatches."],
+        "ro": ["Am construit aplicații Android, inclusiv Kia Access pentru mașinile Kia.", "Am integrat rețeaua cu OkHttp, permisiunile cu Dexter, Firebase Analytics și Cloud Messaging.", "Am adăugat suport pentru ceasuri inteligente prin Google Play Services Wearable."]
+      }
+    },
+    {
+      "period": { "en": "May 2016 – Jul 2017", "ro": "mai 2016 – iul. 2017" },
+      "role": { "en": "C++ Developer, freelance", "ro": "Developer C++, freelance" },
+      "company": "Iacob Liviu Alexandru PFA",
+      "points": {
+        "en": ["Built cross-platform software for controlling and monitoring large drone fleets with C++ and Qt.", "Designed responsive Qt interfaces for control and monitoring."],
+        "ro": ["Am construit software multiplatformă pentru controlul și monitorizarea flotelor mari de drone, în C++ și Qt.", "Am făcut interfețe Qt pentru control și monitorizare."]
+      }
+    },
+    {
+      "period": { "en": "Feb 2015 – May 2016", "ro": "feb. 2015 – mai 2016" },
+      "role": { "en": "Android & C++ Developer", "ro": "Developer Android și C++" },
+      "company": "Newrosoft",
+      "points": {
+        "en": ["First Android and C++ apps delivered to clients."],
+        "ro": ["Primele aplicații Android și C++ livrate clienților."]
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "kia", "name": "Kia Access", "image": "img/kia.webp",
+      "kind": { "en": "Production app, Team Extension", "ro": "Aplicație în producție, Team Extension" },
+      "text": { "en": "Remote control for Kia cars from the phone and the watch: locks, climate, notifications.", "ro": "Controlul mașinilor Kia de pe telefon și de pe ceas: încuiere, climatizare, notificări." },
+      "tech": ["Java", "Android SDK", "OkHttp", "Firebase", "Wear OS"],
+      "link": "https://play.google.com/store/search?q=Kia%20Access&c=apps"
+    },
+    {
+      "id": "drone", "name": "Drone control", "image": "img/drone.webp",
+      "kind": { "en": "Freelance, 2016–2017", "ro": "Freelance, 2016–2017" },
+      "text": { "en": "Cross-platform software to plan, control and monitor large drone fleets.", "ro": "Software multiplatformă pentru planificarea, controlul și monitorizarea flotelor mari de drone." },
+      "tech": ["C++", "Qt"],
+      "link": null
+    },
+    {
+      "id": "lasertag", "name": "LaserTag AR", "image": "img/lasertag.webp",
+      "kind": { "en": "Personal prototype", "ro": "Prototip personal" },
+      "text": { "en": "An AR game that detects people through the camera and classifies hit zones on the device, tested with real-device logs for distance, light and motion.", "ro": "Un joc AR care recunoaște oamenii prin cameră și clasifică zonele lovite direct pe telefon, testat cu jurnale reale de distanță, lumină și mișcare." },
+      "tech": ["Kotlin", "CameraX", "MediaPipe", "On-device AI"],
+      "link": null
+    },
+    {
+      "id": "numin", "name": "Numin", "image": "img/numin.webp",
+      "kind": { "en": "Personal product, Android and iOS", "ro": "Produs personal, Android și iOS" },
+      "text": { "en": "A Compose Multiplatform app for practices, client records and reminders, in English, Romanian and Spanish, with subscriptions and crash reporting.", "ro": "O aplicație Compose Multiplatform pentru practici, evidența clienților și mementouri, în engleză, română și spaniolă, cu abonamente și raportarea erorilor." },
+      "tech": ["Kotlin Multiplatform", "Compose Multiplatform", "SQLDelight", "RevenueCat", "Sentry", "Maestro"],
+      "link": null
+    }
+  ],
+  "skills": [
+    { "id": "android", "level": "core", "evidence": { "en": "Android apps since 2015, Kia Access in production", "ro": "Aplicații Android din 2015, Kia Access în producție" } },
+    { "id": "java", "level": "core", "evidence": { "en": "Kia Access and Android apps since 2015", "ro": "Kia Access și aplicații Android din 2015" } },
+    { "id": "kotlin", "level": "core", "evidence": { "en": "Numin, LaserTag AR", "ro": "Numin, LaserTag AR" } },
+    { "id": "kmp", "level": "core", "evidence": { "en": "Numin on Android and iOS", "ro": "Numin pe Android și iOS" } },
+    { "id": "compose-multiplatform", "level": "core", "evidence": { "en": "Numin user interface", "ro": "Interfața Numin" } },
+    { "id": "jetpack-compose", "level": "used", "evidence": { "en": "Used in Android projects", "ro": "Folosit în proiecte Android" } },
+    { "id": "material", "level": "used", "evidence": { "en": "Material 3 in Numin", "ro": "Material 3 în Numin" } },
+    { "id": "camerax", "level": "used", "evidence": { "en": "LaserTag AR camera pipeline", "ro": "Camera din LaserTag AR" } },
+    { "id": "wear-os", "level": "used", "evidence": { "en": "Wearable support in Kia Access", "ro": "Suport pentru ceas în Kia Access" } },
+    { "id": "ios", "level": "basic", "evidence": { "en": "iOS side of Numin through Kotlin Multiplatform", "ro": "Partea de iOS din Numin, prin Kotlin Multiplatform" } },
+    { "id": "swift", "level": "basic", "evidence": { "en": "Reads and adjusts Swift code", "ro": "Citește și ajustează cod Swift" } },
+    { "id": "coroutines", "level": "core", "evidence": { "en": "Numin background work and database writes", "ro": "Lucrul în fundal și scrierile în baza de date din Numin" } },
+    { "id": "koin", "level": "used", "evidence": { "en": "Dependency injection in Numin", "ro": "Injectarea dependențelor în Numin" } },
+    { "id": "sqldelight", "level": "used", "evidence": { "en": "Numin persistence", "ro": "Persistența în Numin" } },
+    { "id": "sql", "level": "used", "evidence": { "en": "SQL and MySQL", "ro": "SQL și MySQL" } },
+    { "id": "rest-api", "level": "core", "evidence": { "en": "Kia Access backend integration", "ro": "Integrarea cu serverul în Kia Access" } },
+    { "id": "okhttp", "level": "core", "evidence": { "en": "Kia Access networking", "ro": "Rețeaua în Kia Access" } },
+    { "id": "firebase", "level": "core", "evidence": { "en": "Analytics and push notifications in Kia Access", "ro": "Analytics și notificări push în Kia Access" } },
+    { "id": "revenuecat", "level": "used", "evidence": { "en": "Numin subscriptions", "ro": "Abonamentele din Numin" } },
+    { "id": "sentry", "level": "used", "evidence": { "en": "Numin crash reporting", "ro": "Raportarea erorilor în Numin" } },
+    { "id": "gradle", "level": "used", "evidence": { "en": "Signed R8 release builds", "ro": "Build-uri de release semnate, cu R8" } },
+    { "id": "google-play", "level": "core", "evidence": { "en": "Release and store readiness for Kia Access and Numin", "ro": "Publicarea și pregătirea pentru magazin la Kia Access și Numin" } },
+    { "id": "git", "level": "core", "evidence": { "en": "Daily work with Git and GitHub", "ro": "Lucru zilnic cu Git și GitHub" } },
+    { "id": "junit", "level": "core", "evidence": { "en": "Writes unit tests regularly", "ro": "Scrie teste unitare în mod regulat" } },
+    { "id": "espresso", "level": "core", "evidence": { "en": "Writes UI tests regularly", "ro": "Scrie teste de interfață în mod regulat" } },
+    { "id": "maestro", "level": "core", "evidence": { "en": "Emulator UI tests and build-to-build comparisons", "ro": "Teste pe emulator și comparații între build-uri" } },
+    { "id": "ai-assisted", "level": "core", "evidence": { "en": "A team of Claude Code and Codex agents for coding, QA and tooling", "ro": "O echipă de agenți Claude Code și Codex pentru cod, testare și unelte" } },
+    { "id": "mediapipe", "level": "used", "evidence": { "en": "Person detection and segmentation in LaserTag AR", "ro": "Detecția și segmentarea persoanelor în LaserTag AR" } },
+    { "id": "cpp", "level": "used", "evidence": { "en": "Drone software, 2016–2017", "ro": "Software pentru drone, 2016–2017" } },
+    { "id": "qt", "level": "used", "evidence": { "en": "Drone control interfaces", "ro": "Interfețele de control pentru drone" } },
+    { "id": "javascript", "level": "basic", "evidence": { "en": "Web pages and tooling", "ro": "Pagini web și unelte" } },
+    { "id": "html", "level": "basic", "evidence": { "en": "Web pages and WebView content", "ro": "Pagini web și conținut WebView" } }
+  ],
+  "education": {
+    "en": "Bachelor's degree in Informatics, Petroleum-Gas University of Ploiești, 2012–2014",
+    "ro": "Licență în Informatică, Universitatea Petrol-Gaze din Ploiești, 2012–2014"
+  }
+}
