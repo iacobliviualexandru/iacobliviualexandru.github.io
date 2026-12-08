@@ -1,6 +1,9 @@
 {
   "name": "Iacob Liviu Alexandru",
-  "title": { "en": "Android & Multiplatform Developer", "ro": "Developer Android și Multiplatform" },
+  "title": {
+    "en": "Android & Multiplatform Developer",
+    "ro": "Developer Android și Multiplatform"
+  },
   "location": "Ploiești, Romania",
   "links": {
     "linkedin": "https://www.linkedin.com/in/iacob-liviu-alexandru-664aa4ba",
@@ -13,60 +16,210 @@
   },
   "experience": [
     {
-      "period": { "en": "Jul 2017 – present", "ro": "iul. 2017 – prezent" },
-      "role": { "en": "Android Developer", "ro": "Developer Android" },
+      "period": {
+        "en": "Jul 2017 – present",
+        "ro": "iul. 2017 – prezent"
+      },
+      "role": {
+        "en": "Android Developer",
+        "ro": "Developer Android"
+      },
       "company": "Team Extension SRL",
       "points": {
-        "en": ["Built Android apps, including Kia Access for Kia vehicles.", "Integrated OkHttp networking, Dexter permissions, Firebase Analytics and Cloud Messaging.", "Added Google Play Services Wearable support for smartwatches."],
-        "ro": ["Am construit aplicații Android, inclusiv Kia Access pentru mașinile Kia.", "Am integrat rețeaua cu OkHttp, permisiunile cu Dexter, Firebase Analytics și Cloud Messaging.", "Am adăugat suport pentru ceasuri inteligente prin Google Play Services Wearable."]
+        "en": [
+          "Built Android apps, including Kia Access for Kia vehicles.",
+          "Integrated OkHttp networking, Dexter permissions, Firebase Analytics and Cloud Messaging.",
+          "Added Google Play Services Wearable support for smartwatches."
+        ],
+        "ro": [
+          "Am construit aplicații Android, inclusiv Kia Access pentru mașinile Kia.",
+          "Am integrat rețeaua cu OkHttp, permisiunile cu Dexter, Firebase Analytics și Cloud Messaging.",
+          "Am adăugat suport pentru ceasuri inteligente prin Google Play Services Wearable."
+        ]
       }
     },
     {
-      "period": { "en": "May 2016 – Jul 2017", "ro": "mai 2016 – iul. 2017" },
-      "role": { "en": "C++ Developer, freelance", "ro": "Developer C++, freelance" },
+      "period": {
+        "en": "Volunteer",
+        "ro": "Voluntariat"
+      },
+      "role": {
+        "en": "Founding member, built the club app",
+        "ro": "Membru fondator, am construit aplicația clubului"
+      },
+      "company": "Ascension Airsoft-Club",
+      "points": {
+        "en": [
+          "Built the club web app with React and Supabase: members, events, attendance, dues and finances in one place.",
+          "Brought in what I learned as vice president of CBS Ploiești sports club."
+        ],
+        "ro": [
+          "Am construit aplicația web a clubului, cu React și Supabase: membri, evenimente, prezență, cotizații și finanțe într-un singur loc.",
+          "Am adus aici experiența de vicepreședinte la clubul sportiv CBS Ploiești."
+        ]
+      }
+    },
+    {
+      "period": {
+        "en": "Volunteer",
+        "ro": "Voluntariat"
+      },
+      "role": {
+        "en": "Vice President",
+        "ro": "Vicepreședinte"
+      },
+      "company": "Clubul Sportiv CBS Ploiești",
+      "points": {
+        "en": [
+          "Helped run the club: members, events and contributions."
+        ],
+        "ro": [
+          "Am ajutat la conducerea clubului: membri, evenimente și contribuții."
+        ]
+      }
+    },
+    {
+      "period": {
+        "en": "May 2016 – Jul 2017",
+        "ro": "mai 2016 – iul. 2017"
+      },
+      "role": {
+        "en": "C++ Developer, freelance",
+        "ro": "Developer C++, freelance"
+      },
       "company": "Iacob Liviu Alexandru PFA",
       "points": {
-        "en": ["Built cross-platform software for controlling and monitoring large drone fleets with C++ and Qt.", "Designed responsive Qt interfaces for control and monitoring."],
-        "ro": ["Am construit software multiplatformă pentru controlul și monitorizarea flotelor mari de drone, în C++ și Qt.", "Am făcut interfețe Qt pentru control și monitorizare."]
+        "en": [
+          "Built cross-platform software for controlling and monitoring large drone fleets with C++ and Qt.",
+          "Designed responsive Qt interfaces for control and monitoring."
+        ],
+        "ro": [
+          "Am construit software multiplatformă pentru controlul și monitorizarea flotelor mari de drone, în C++ și Qt.",
+          "Am făcut interfețe Qt pentru control și monitorizare."
+        ]
       }
     },
     {
-      "period": { "en": "Feb 2015 – May 2016", "ro": "feb. 2015 – mai 2016" },
-      "role": { "en": "Android & C++ Developer", "ro": "Developer Android și C++" },
+      "period": {
+        "en": "Feb 2015 – May 2016",
+        "ro": "feb. 2015 – mai 2016"
+      },
+      "role": {
+        "en": "Android & C++ Developer",
+        "ro": "Developer Android și C++"
+      },
       "company": "Newrosoft",
       "points": {
-        "en": ["First Android and C++ apps delivered to clients."],
-        "ro": ["Primele aplicații Android și C++ livrate clienților."]
+        "en": [
+          "First Android and C++ apps delivered to clients."
+        ],
+        "ro": [
+          "Primele aplicații Android și C++ livrate clienților."
+        ]
       }
     }
   ],
   "projects": [
     {
-      "id": "kia", "name": "Kia Access", "image": "img/kia.webp",
-      "kind": { "en": "Production app, Team Extension", "ro": "Aplicație în producție, Team Extension" },
-      "text": { "en": "Remote control for Kia cars from the phone and the watch: locks, climate, notifications.", "ro": "Controlul mașinilor Kia de pe telefon și de pe ceas: încuiere, climatizare, notificări." },
-      "tech": ["Java", "Android SDK", "OkHttp", "Firebase", "Wear OS"],
+      "id": "kia",
+      "name": "Kia Access",
+      "image": "img/kia.webp",
+      "kind": {
+        "en": "Production app, Team Extension",
+        "ro": "Aplicație în producție, Team Extension"
+      },
+      "text": {
+        "en": "Remote control for Kia cars from the phone and the watch: locks, climate, notifications.",
+        "ro": "Controlul mașinilor Kia de pe telefon și de pe ceas: încuiere, climatizare, notificări."
+      },
+      "tech": [
+        "Java",
+        "Android SDK",
+        "OkHttp",
+        "Firebase",
+        "Wear OS"
+      ],
       "link": "https://play.google.com/store/search?q=Kia%20Access&c=apps"
     },
     {
-      "id": "drone", "name": "Drone control", "image": "img/drone.webp",
-      "kind": { "en": "Freelance, 2016–2017", "ro": "Freelance, 2016–2017" },
-      "text": { "en": "Cross-platform software to plan, control and monitor large drone fleets.", "ro": "Software multiplatformă pentru planificarea, controlul și monitorizarea flotelor mari de drone." },
-      "tech": ["C++", "Qt"],
+      "id": "ascension",
+      "name": "Ascension Airsoft-Club",
+      "image": "img/ascension.webp",
+      "kind": {
+        "en": "Club web app, in use",
+        "ro": "Aplicație web pentru club, în folosință"
+      },
+      "text": {
+        "en": "The club runs on it: event sign-up with a waiting list, QR attendance, monthly dues and the club register, referee scheduling, field-setup tasks, ranks and permissions, and post-game voting for awards.",
+        "ro": "Clubul funcționează cu ea: înscriere la evenimente cu listă de așteptare, prezență cu cod QR, cotizații și registrul clubului, programarea arbitrilor, taskuri de amenajare, grade și permisiuni, plus votul pentru distincții după joc."
+      },
+      "tech": [
+        "React",
+        "Supabase",
+        "PostgreSQL",
+        "QR"
+      ],
+      "link": "https://ascension-brotherhood.krooghar.chatgpt.site/",
+      "linkLabel": "proj.link_app"
+    },
+    {
+      "id": "drone",
+      "name": "Drone control",
+      "image": "img/drone.webp",
+      "kind": {
+        "en": "Freelance, 2016–2017",
+        "ro": "Freelance, 2016–2017"
+      },
+      "text": {
+        "en": "Cross-platform software to plan, control and monitor large drone fleets.",
+        "ro": "Software multiplatformă pentru planificarea, controlul și monitorizarea flotelor mari de drone."
+      },
+      "tech": [
+        "C++",
+        "Qt"
+      ],
       "link": null
     },
     {
-      "id": "lasertag", "name": "LaserTag AR", "image": "img/lasertag.webp",
-      "kind": { "en": "Personal prototype", "ro": "Prototip personal" },
-      "text": { "en": "An AR game that detects people through the camera and classifies hit zones on the device, tested with real-device logs for distance, light and motion.", "ro": "Un joc AR care recunoaște oamenii prin cameră și clasifică zonele lovite direct pe telefon, testat cu jurnale reale de distanță, lumină și mișcare." },
-      "tech": ["Kotlin", "CameraX", "MediaPipe", "On-device AI"],
+      "id": "lasertag",
+      "name": "LaserTag AR",
+      "image": "img/lasertag.webp",
+      "kind": {
+        "en": "Personal prototype",
+        "ro": "Prototip personal"
+      },
+      "text": {
+        "en": "An AR game that detects people through the camera and classifies hit zones on the device, tested with real-device logs for distance, light and motion.",
+        "ro": "Un joc AR care recunoaște oamenii prin cameră și clasifică zonele lovite direct pe telefon, testat cu jurnale reale de distanță, lumină și mișcare."
+      },
+      "tech": [
+        "Kotlin",
+        "CameraX",
+        "MediaPipe",
+        "On-device AI"
+      ],
       "link": null
     },
     {
-      "id": "numin", "name": "Numin", "image": "img/numin.webp",
-      "kind": { "en": "Personal product, Android and iOS", "ro": "Produs personal, Android și iOS" },
-      "text": { "en": "A Compose Multiplatform app for practices, client records and reminders, in English, Romanian and Spanish, with subscriptions and crash reporting.", "ro": "O aplicație Compose Multiplatform pentru practici, evidența clienților și mementouri, în engleză, română și spaniolă, cu abonamente și raportarea erorilor." },
-      "tech": ["Kotlin Multiplatform", "Compose Multiplatform", "SQLDelight", "RevenueCat", "Sentry", "Maestro"],
+      "id": "numin",
+      "name": "Numin",
+      "image": "img/numin.webp",
+      "kind": {
+        "en": "Personal product, Android and iOS",
+        "ro": "Produs personal, Android și iOS"
+      },
+      "text": {
+        "en": "A Compose Multiplatform app for practices, client records and reminders, in English, Romanian and Spanish, with subscriptions and crash reporting.",
+        "ro": "O aplicație Compose Multiplatform pentru practici, evidența clienților și mementouri, în engleză, română și spaniolă, cu abonamente și raportarea erorilor."
+      },
+      "tech": [
+        "Kotlin Multiplatform",
+        "Compose Multiplatform",
+        "SQLDelight",
+        "RevenueCat",
+        "Sentry",
+        "Maestro"
+      ],
       "link": null
     }
   ],
@@ -108,6 +261,9 @@
     { "id": "maestro", "level": "core", "evidence": { "en": "Emulator UI tests and build-to-build comparisons", "ro": "Teste pe emulator și comparații între build-uri" } },
     { "id": "ai-assisted", "level": "core", "evidence": { "en": "A team of Claude Code and Codex agents for coding, QA and tooling", "ro": "O echipă de agenți Claude Code și Codex pentru cod, testare și unelte" } },
     { "id": "mediapipe", "level": "used", "evidence": { "en": "Person detection and segmentation in LaserTag AR", "ro": "Detecția și segmentarea persoanelor în LaserTag AR" } },
+    { "id": "react", "level": "used", "evidence": { "en": "Ascension Airsoft-Club web app", "ro": "Aplicația web Ascension Airsoft-Club" } },
+    { "id": "supabase", "level": "used", "evidence": { "en": "Auth, database and server functions for the club app", "ro": "Autentificare, bază de date și funcții pe server pentru aplicația clubului" } },
+    { "id": "postgresql", "level": "used", "evidence": { "en": "Club app database", "ro": "Baza de date a aplicației clubului" } },
     { "id": "cpp", "level": "used", "evidence": { "en": "Drone software, 2016–2017", "ro": "Software pentru drone, 2016–2017" } },
     { "id": "qt", "level": "used", "evidence": { "en": "Drone control interfaces", "ro": "Interfețele de control pentru drone" } },
     { "id": "javascript", "level": "basic", "evidence": { "en": "Web pages and tooling", "ro": "Pagini web și unelte" } },

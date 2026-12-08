@@ -5,7 +5,7 @@ import { stat } from 'node:fs/promises';
 const LIMITE = {
   'hero.webp': 400_000, 'birou.webp': 300_000, 'kia.webp': 250_000, 'drone.webp': 250_000,
   'lasertag.webp': 250_000, 'numin.webp': 250_000, 'echipa.webp': 250_000,
-  'analiza.webp': 250_000, 'og.jpg': 250_000,
+  'analiza.webp': 250_000, 'ascension.webp': 250_000, 'og.jpg': 250_000,
 };
 
 for (const [nume, max] of Object.entries(LIMITE)) {

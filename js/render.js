@@ -21,7 +21,7 @@ export function projectsHtml(profile, lang, dict) {
         <p class="tip">${esc(p.kind[lang])}</p>
         <p>${esc(p.text[lang])}</p>
         <p class="tehnologii">${p.tech.map(esc).join(', ')}</p>
-        ${p.link ? `<a href="${esc(p.link)}" rel="noopener">${esc(t(dict, lang, 'proj.link'))}</a>` : ''}
+        ${p.link ? `<a href="${esc(p.link)}" rel="noopener">${esc(t(dict, lang, p.linkLabel || 'proj.link'))}</a>` : ''}
       </div>
     </article>`).join('');
 }
