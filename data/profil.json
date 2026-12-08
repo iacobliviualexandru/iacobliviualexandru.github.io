@@ -1,8 +1,8 @@
 {
   "name": "Iacob Liviu Alexandru",
   "title": {
-    "en": "Android & Multiplatform Developer",
-    "ro": "Developer Android și Multiplatform"
+    "en": "Product Engineer · AI-native",
+    "ro": "Product Engineer · AI-native"
   },
   "location": "Ploiești, Romania",
   "links": {
@@ -11,8 +11,8 @@
     "kiaAccess": "https://play.google.com/store/search?q=Kia%20Access&c=apps"
   },
   "summary": {
-    "en": "Android and C++ developer with experience in connected-car apps, drone software and personal mobile products. I combine hands-on Android work with Kotlin Multiplatform and a structured, AI-assisted way of building and testing software.",
-    "ro": "Developer Android și C++, cu experiență în aplicații pentru mașini conectate, software pentru drone și produse mobile proprii. Combin munca practică pe Android cu Kotlin Multiplatform și un mod structurat, asistat de AI, de a construi și testa software."
+    "en": "Product engineer with ten years of Android and C++ behind me: a connected-car app in production, drone software and products of my own. Today I build web and mobile products end to end by directing a team of AI agents. I set the direction and the architecture, review the work and test what ships.",
+    "ro": "Product engineer cu zece ani de Android și C++ în spate: o aplicație pentru mașini conectate aflată în producție, software pentru drone și produse proprii. Astăzi construiesc produse web și mobile de la cap la coadă, conducând o echipă de agenți AI. Eu stabilesc direcția și arhitectura, verific munca și testez ce se livrează."
   },
   "experience": [
     {

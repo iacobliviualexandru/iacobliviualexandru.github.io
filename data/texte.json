@@ -6,7 +6,7 @@
     "nav.team": "AI colleagues",
     "nav.contact": "Contact",
     "lang.switch": "Română",
-    "hero.lead": "Ten years of Android, from a connected-car app in production to on-device AI. I work with a team of AI agents and keep the final decisions human.",
+    "hero.lead": "10 years of Android. Today I ship web and mobile products by directing a team of AI agents, and the final decisions stay mine.",
     "hero.cta": "Check my fit for your job",
     "hero.cv": "Download CV (PDF)",
     "an.title": "Does my profile fit your job?",
@@ -60,7 +60,7 @@
     "contact.lead": "The fastest way to reach me is LinkedIn. Email works too.",
     "contact.linkedin": "Message me on LinkedIn",
     "contact.email_show": "Show email address",
-    "footer.note": "The page stores nothing about you."
+    "footer.note": "I built this site together with my AI agents. The page stores nothing about you."
   },
   "ro": {
     "nav.analysis": "Verifică potrivirea",
@@ -69,7 +69,7 @@
     "nav.team": "Colegii AI",
     "nav.contact": "Contact",
     "lang.switch": "English",
-    "hero.lead": "Zece ani de Android, de la o aplicație pentru mașini conectate aflată în producție până la AI pe telefon. Lucrez cu o echipă de agenți AI, dar deciziile finale rămân ale mele.",
+    "hero.lead": "10 ani de Android. Astăzi livrez produse web și mobile conducând o echipă de agenți AI, iar deciziile finale rămân ale mele.",
     "hero.cta": "Verifică dacă mă potrivesc pe jobul tău",
     "hero.cv": "Descarcă CV-ul (PDF)",
     "an.title": "Mă potrivesc pe jobul tău?",
@@ -123,6 +123,6 @@
     "contact.lead": "Cel mai repede mă găsești pe LinkedIn. Merge și emailul.",
     "contact.linkedin": "Scrie-mi pe LinkedIn",
     "contact.email_show": "Arată adresa de email",
-    "footer.note": "Pagina nu salvează nimic despre tine."
+    "footer.note": "Site-ul l-am construit eu, împreună cu agenții mei AI. Pagina nu salvează nimic despre tine."
   }
 }
