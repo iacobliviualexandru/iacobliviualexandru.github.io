@@ -8,7 +8,7 @@ const mediu = () => {
   const m = new Map();
   return { ALLOWED_ORIGINS: `${ORIGINE},http://localhost:8080`, RATE_LIMIT: { get: async (k) => m.get(k) ?? null, put: async (k, v) => { m.set(k, v); } } };
 };
-const deps = (callClaude = async () => ({ score: 80, summary: 's', matched: [], gaps: [] })) => ({ callClaude, now: () => new Date('2026-12-08T10:00:00Z') });
+const deps = (callModel = async () => ({ score: 80, summary: 's', matched: [], gaps: [] })) => ({ callModel, now: () => new Date('2026-12-08T10:00:00Z') });
 const cerere = (body, { origin = ORIGINE, method = 'POST', path = '/analyze' } = {}) =>
   new Request(`https://w.example${path}`, {
     method,
@@ -43,7 +43,7 @@ test('succes: rezultat și analize rămase', async () => {
   assert.deepEqual(await r.json(), { result: { score: 80, summary: 's', matched: [], gaps: [] }, remaining: 4 });
 });
 
-test('a șasea cerere din zi primește 429 fără să cheme Claude', async () => {
+test('a șasea cerere din zi primește 429 fără să cheme modelul', async () => {
   const env = mediu();
   let apeluri = 0;
   const d = deps(async () => { apeluri++; return { score: 1, summary: '', matched: [], gaps: [] }; });
@@ -53,7 +53,7 @@ test('a șasea cerere din zi primește 429 fără să cheme Claude', async () =>
   assert.equal(apeluri, 5);
 });
 
-test('eroarea de la Claude devine 502', async () => {
+test('eroarea de la model devine 502', async () => {
   const r = await handle(cerere({ text: TEXT }), mediu(), deps(async () => { throw new Error('x'); }));
   assert.equal(r.status, 502);
 });

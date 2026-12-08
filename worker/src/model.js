@@ -1,3 +1,6 @@
+export const MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+export const MAX_TOKENS = 1500;
+
 export const RESULT_SCHEMA = {
   type: 'object',
   properties: {
@@ -27,6 +30,7 @@ export function buildRequest({ text, lang, profile }) {
     'score: an integer from 0 to 100 for the overall fit. summary: two or three honest sentences.',
     'matched: requirements he meets, each with concrete evidence from the profile. gaps: requirements he does not meet, each with a short, fair note.',
     `Write summary, evidence and notes in ${LANG[lang]}.`,
+    'Answer only with a JSON object that follows the given schema.',
     '',
     '<profile>',
     JSON.stringify(profile),
@@ -34,18 +38,34 @@ export function buildRequest({ text, lang, profile }) {
   ].join('\n');
   const safeText = String(text).replace(/</g, '‹').replace(/>/g, '›');
   return {
-    model: 'claude-haiku-5-5',
-    max_tokens: 4000,
-    system,
-    output_config: { effort: 'low', format: { type: 'json_schema', schema: RESULT_SCHEMA } },
-    messages: [{ role: 'user', content: `<job_ad>\n${safeText}\n</job_ad>` }],
+    model: MODEL,
+    input: {
+      messages: [
+        { role: 'system', content: system },
+        { role: 'user', content: `<job_ad>\n${safeText}\n</job_ad>` },
+      ],
+      response_format: { type: 'json_schema', json_schema: RESULT_SCHEMA },
+      max_tokens: MAX_TOKENS,
+      temperature: 0.2,
+    },
   };
 }
 
-export function parseResult(response) {
-  if (response.stop_reason === 'refusal') throw new Error('refusal');
-  if (response.stop_reason === 'max_tokens') throw new Error('truncated');
-  const block = response.content.find((b) => b.type === 'text');
-  if (!block) throw new Error('no_text');
-  return JSON.parse(block.text);
+function toObject(value) {
+  if (value && typeof value === 'object') return value;
+  if (typeof value !== 'string' || !value.trim()) throw new Error('no_output');
+  const cleaned = value.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
+  try {
+    return JSON.parse(cleaned);
+  } catch {
+    throw new Error('invalid_json');
+  }
+}
+
+export function parseResult(output) {
+  if (!output || typeof output !== 'object') throw new Error('no_output');
+  const r = toObject(output.response);
+  if (typeof r.score !== 'number' || !Number.isFinite(r.score)) throw new Error('invalid_result');
+  if (typeof r.summary !== 'string' || !Array.isArray(r.matched) || !Array.isArray(r.gaps)) throw new Error('invalid_result');
+  return r;
 }

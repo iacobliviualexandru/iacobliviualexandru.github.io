@@ -37,7 +37,7 @@ export async function handle(request, env, deps) {
   if (!quota.allowed) return json(429, { error: 'limit', remaining: 0 }, origin);
 
   try {
-    const result = await deps.callClaude({ text, lang });
+    const result = await deps.callModel({ text, lang });
     return json(200, { result, remaining: quota.remaining }, origin);
   } catch (err) {
     console.error('analiza AI a esuat', err);

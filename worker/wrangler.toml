@@ -6,6 +6,9 @@ compatibility_flags = ["nodejs_compat"]
 [vars]
 ALLOWED_ORIGINS = "https://iacobliviualexandru.github.io,http://localhost:8080"
 
+[ai]
+binding = "AI"
+
 [[kv_namespaces]]
 binding = "RATE_LIMIT"
 id = "SE_COMPLETEAZA_LA_SARCINA_10"
