@@ -12,6 +12,13 @@ function cors(origin) {
   };
 }
 
+// Workers AI error 3036 (HTTP 429): "You have used up your daily free allocation of 10,000 neurons."
+// https://developers.cloudflare.com/workers-ai/platform/errors/
+export function isQuotaError(err) {
+  const msg = String(err?.message ?? err ?? '');
+  return /(^|\D)3036(\D|$)/.test(msg) || /daily free allocation/i.test(msg);
+}
+
 const json = (status, body, origin) =>
   new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', ...cors(origin) } });
 
@@ -40,6 +47,10 @@ export async function handle(request, env, deps) {
     const result = await deps.callModel({ text, lang });
     return json(200, { result, remaining: quota.remaining }, origin);
   } catch (err) {
+    if (isQuotaError(err)) {
+      console.error('Workers AI: alocarea gratuita zilnica s-a terminat');
+      return json(503, { error: 'quota' }, origin);
+    }
     console.error('analiza AI a esuat', err);
     return json(502, { error: 'ai_error' }, origin);
   }

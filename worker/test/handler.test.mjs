@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { handle } from '../src/handler.js';
+import { handle, isQuotaError } from '../src/handler.js';
 
 const ORIGINE = 'https://iacobliviualexandru.github.io';
 const TEXT = 'Senior Android Developer with Kotlin, Jetpack Compose and Espresso experience.';
@@ -56,4 +56,25 @@ test('a șasea cerere din zi primește 429 fără să cheme modelul', async () =
 test('eroarea de la model devine 502', async () => {
   const r = await handle(cerere({ text: TEXT }), mediu(), deps(async () => { throw new Error('x'); }));
   assert.equal(r.status, 502);
+});
+
+test('alocarea gratuită Workers AI terminată (3036) devine 503 quota', async () => {
+  const err = new Error("3036: You have used up your daily free allocation of 10,000 neurons. Please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage.");
+  const r = await handle(cerere({ text: TEXT }), mediu(), deps(async () => { throw err; }));
+  assert.equal(r.status, 503);
+  assert.deepEqual(await r.json(), { error: 'quota' });
+});
+
+test('alte erori Workers AI, inclusiv 3040 lipsă capacitate, rămân 502 ai_error', async () => {
+  const r = await handle(cerere({ text: TEXT }), mediu(), deps(async () => { throw new Error('3040: Capacity temporarily exceeded, please try again.'); }));
+  assert.equal(r.status, 502);
+  assert.deepEqual(await r.json(), { error: 'ai_error' });
+});
+
+test('isQuotaError recunoaște codul 3036 sau textul alocării zilnice', () => {
+  assert.ok(isQuotaError(new Error('AiError: 3036: limit')));
+  assert.ok(isQuotaError(new Error('You have used up your daily free allocation of 10,000 neurons.')));
+  assert.ok(!isQuotaError(new Error('30360 other')));
+  assert.ok(!isQuotaError(new Error("JSON Mode couldn't be met")));
+  assert.ok(!isQuotaError(undefined));
 });

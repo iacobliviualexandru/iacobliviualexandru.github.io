@@ -7,6 +7,7 @@ export async function requestAiAnalysis({ text, lang, endpoint, fetchFn = fetch 
       body: JSON.stringify({ text, lang }),
     });
     if (res.status === 429) return { ok: false, reason: 'limit' };
+    if (res.status === 503) return { ok: false, reason: 'quota' };
     if (res.status === 400) return { ok: false, reason: 'too_short' };
     if (res.status === 413) return { ok: false, reason: 'too_long' };
     if (!res.ok) return { ok: false, reason: 'error' };

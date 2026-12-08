@@ -32,3 +32,8 @@ test('400 înseamnă text prea scurt', async () => {
   const r = await requestAiAnalysis({ text: 'x', lang: 'en', endpoint: 'https://w/analyze', fetchFn: raspuns(400, { error: 'too_short' }) });
   assert.deepEqual(r, { ok: false, reason: 'too_short' });
 });
+
+test('503 quota înseamnă că s-a terminat alocarea AI gratuită pe azi', async () => {
+  const r = await requestAiAnalysis({ text: 'x', lang: 'en', endpoint: 'https://w/analyze', fetchFn: raspuns(503, { error: 'quota' }) });
+  assert.deepEqual(r, { ok: false, reason: 'quota' });
+});
